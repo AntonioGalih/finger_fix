@@ -10,6 +10,7 @@ import {
   CalendarCheck2,
   MapPin,
   CalendarDays,
+  Fingerprint,
 } from "@/components/icons/lucide-exports";
 import type { LucideIcon } from "@/components/icons/lucide-exports";
 
@@ -135,6 +136,21 @@ export function getMenuList(pathname: string): Group[] {
           label: "My Leaves",
           icon: CalendarDays,
           active: pathname.includes("/leaves")
+        }
+      ]
+    },
+
+    // ========================================
+    // FINGERPRINT
+    // ========================================
+    {
+      groupLabel: "Fingerprint",
+      menus: [
+        {
+          href: "/finger",
+          label: "Finger Registration",
+          icon: Fingerprint,
+          active: pathname.includes("/finger")
         }
       ]
     },

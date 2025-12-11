@@ -18,6 +18,7 @@ import {
   CalendarDays,
   Plus,
   ListChecks,
+  Fingerprint,
 } from 'lucide-react';
 import {
   Sidebar,
@@ -113,6 +114,11 @@ const getSidebarGroups = (): NavGroup[] => [
           { title: 'New Request', url: '/leaves/new', icon: Plus },
           { title: 'Manage Types', url: '/leaves/types', icon: ListChecks, requiresAdmin: true },
         ],
+      },
+      {
+        title: 'Fingerprint',
+        url: '/finger',
+        icon: Fingerprint,
       },
       {
         title: 'Settings',
